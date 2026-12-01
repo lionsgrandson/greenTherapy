@@ -50,7 +50,7 @@ export default {
       return Response.redirect(new URL("/", url.origin), 301);
     }
 
-    const rewrites = { "/retreat": "/retreat.html", "/treatments": "/treatments.html" };
+    const rewrites = { "/blog": "/blog.html", "/blog/": "/blog.html", "/retreat": "/retreat.html", "/treatments": "/treatments.html" };
     const target = new URL(request.url);
     // Wrangler's html_handling is "none", so explicitly map the domain root.
     // Without this, /index.html works but / can return an asset 404.

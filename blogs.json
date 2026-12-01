@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "example-post",
+    "published": false,
+    "date": "2026-12-01",
+    "title": "כותרת המאמר",
+    "excerpt": "תקציר קצר של המאמר",
+    "category": "וולנס",
+    "image": "assets/client/massage-seaside-terrace.jpg",
+    "imageAlt": "עמדות עיסוי מול הים",
+    "content": [
+      "פסקה ראשונה",
+      "פסקה שנייה"
+    ],
+    "en": {
+      "title": "Article title",
+      "excerpt": "Short article introduction",
+      "category": "Wellness",
+      "imageAlt": "Massage stations overlooking the sea",
+      "content": [
+        "First paragraph",
+        "Second paragraph"
+      ]
+    }
+  }
+]

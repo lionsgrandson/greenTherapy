@@ -1,0 +1,3 @@
+# Blog
+
+Edit `blogs.json` and push to main. The existing static deployment publishes the updated file. Set `published` to true to publish the example after replacing its content. Use unique lowercase hyphenated slugs, ISO dates (YYYY-MM-DD), optional local image paths and imageAlt, and an array of plain-text paragraphs in `content`. Optional `en` overrides supply English translations; otherwise Hebrew content is shown. Posts sort newest first. Article links use `blog.html?post=slug`; the canonical and sitemap refer to the listing only. Drafts are hidden from the UI but are publicly downloadable in JSON, so never store confidential drafts. No backend is required.
