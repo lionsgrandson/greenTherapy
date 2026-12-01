@@ -1,5 +1,33 @@
 [
   {
+    "slug": "wellness-at-work",
+    "published": true,
+    "date": "2026-12-01",
+    "title": "רגע של רוגע באמצע יום העבודה",
+    "excerpt": "איך אפשר לשלב רגעים של רוגע והתחדשות בשגרת העבודה וליצור חוויה משותפת לצוות?",
+    "category": "וולנס ואירועי חברה",
+    "image": "assets/client/massage-seaside-terrace.jpg",
+    "imageAlt": "עמדות עיסוי במרפסת מול הים",
+    "content": [
+      "יום עבודה עמוס מורכב ממשימות, פגישות והחלטות. לפעמים כל מה שצריך כדי לשנות את האווירה הוא לעצור לרגע, להתרחק מהמסך ולפנות זמן לעצמנו.",
+      "יום וולנס לצוות הוא הזדמנות לשלב הפוגה נעימה בשגרת העבודה. מתחמי עיסוי, סדנאות ובר שייקים יכולים להשתלב באירוע חברה ולתת לכל משתתף לבחור את החוויה שמתאימה לו.",
+      "כשמתכננים אירוע, כדאי להתחשב במספר המשתתפים, במרחב הזמין ובזמן שעומד לרשות הצוות. אפשר לשלב מספר פעילויות במקביל או להקדיש זמן לחוויה אחת משותפת.",
+      "ב-Green Therapy אנחנו מתאימים את החוויה לאופי האירוע ולצרכים של המשתתפים. מוזמנים ליצור איתנו קשר ולתכנן את יום הוולנס הבא שלכם."
+    ],
+    "en": {
+      "title": "A moment of calm in the middle of the workday",
+      "excerpt": "How can you make room for relaxation and renewal during the workday and create a shared experience for your team?",
+      "category": "Wellness and corporate events",
+      "imageAlt": "Massage stations on a terrace overlooking the sea",
+      "content": [
+        "A busy workday is filled with tasks, meetings and decisions. Sometimes a short break away from the screen is all it takes to change the atmosphere.",
+        "A team wellness day offers a chance to take a pleasant break from the usual routine. Massage stations, workshops and a smoothie bar can be incorporated into a corporate event, allowing participants to choose the experience that suits them.",
+        "When planning an event, consider the number of participants, available space and time. Several activities can run alongside one another, or the team can enjoy a single shared experience.",
+        "At Green Therapy, we tailor the experience to the event and its participants. Get in touch to plan your next wellness day."
+      ]
+    }
+  },
+  {
     "slug": "example-post",
     "published": false,
     "date": "2026-12-01",
