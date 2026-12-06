@@ -4,7 +4,24 @@
 /gallery / 301
 /gallery.html / 301
 
-/retreat /retreat.html 200
-/treatments /treatments.html 200
+/retreat /retreat.html 301
+/treatments /treatments.html 301
 /couple /couple.html 301
 /couple/ /couple.html 301
+
+/spa /spa.html 301
+/spa/ /spa.html 301
+/ice-bath /ice-bath.html 301
+/ice-bath/ /ice-bath.html 301
+/workshops /workshops.html 301
+/workshops/ /workshops.html 301
+/healthy-bar /healthy-bar.html 301
+/healthy-bar/ /healthy-bar.html 301
+/about /about.html 301
+/about/ /about.html 301
+/contact /contact.html 301
+/contact/ /contact.html 301
+/blog /blog.html 301
+/blog/ /blog.html 301
+/retreat/ /retreat.html 301
+/treatments/ /treatments.html 301
