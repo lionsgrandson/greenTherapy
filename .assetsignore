@@ -13,3 +13,7 @@ README.md
 .assetsignore
 translations-he-en.json
 _redirects
+.wrangler/
+AI_ATTRIBUTION.md
+BLOG.md
+SEO_IMPLEMENTATION.md
