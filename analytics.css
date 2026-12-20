@@ -1,0 +1,8 @@
+
+.gt-analytics-settings{padding:8px 16px;text-align:center;background:#fff8f5;color:#211a14;font:inherit}
+.gt-analytics-settings button{font:inherit;cursor:pointer;padding:8px 14px;margin:4px;border:1px solid #2d5a43;border-radius:8px;color:#213c2d;background:#fff}
+.gt-analytics-settings button:focus-visible,.gt-analytics-prompt a:focus-visible{outline:2px solid #2d5a43;outline-offset:2px}
+.gt-analytics-prompt{position:fixed;z-index:60;inset-inline:16px;bottom:calc(86px + env(safe-area-inset-bottom));width:min(560px,calc(100% - 32px));box-sizing:border-box;margin-inline:auto;padding:12px 16px;background:#fff8f5;border:1px solid #2d5a43;border-radius:12px;box-shadow:0 12px 36px #211a1430;font-size:16px}
+.gt-analytics-prompt[hidden]{display:none}
+.gt-analytics-prompt p{margin:0 0 6px}
+.gt-analytics-prompt a{color:#213c2d;display:inline-block;padding:8px;text-decoration:underline}

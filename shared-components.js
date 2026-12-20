@@ -2,6 +2,7 @@ import React, {useMemo, useRef, useState} from "https://esm.sh/react@19.1.1";
 import {createRoot} from "https://esm.sh/react-dom@19.1.1/client";
 import "./copy-overrides.js";
 import "./seo-copy.js";
+import {startAnalytics} from "./analytics.mjs";
 
 const h=React.createElement;
 const PHONE="+972 53-532-4962";
@@ -393,16 +394,6 @@ function updateSeo(){
   const ogu=document.querySelector('meta[property="og:url"]'); if(ogu) ogu.content=canonical.href;
 }
 
-function trackContactIntent(){
-  document.addEventListener("click",e=>{
-    const a=e.target.closest("a[href]");
-    if(!a||typeof window.gtag!=="function")return;
-    const url=a.getAttribute("href")||"";
-    const via=url.includes("wa.me/")?"whatsapp":url.startsWith("tel:")?"telephone":url.startsWith("mailto:")?"email":null;
-    if(!via)return;
-    window.gtag("event","contact_click",{contact_method:via,lead_type:["spa.html","ice-bath.html","workshops.html","healthy-bar.html","index.html"].includes(PAGE)?"b2b":"b2c",landing_page:location.pathname});
-  });
-}
 function initContextualLinks(){
   document.querySelectorAll("[data-wa-he],[data-wa-en]").forEach(el=>{
     const msg=LANG==="he"?el.dataset.waHe:el.dataset.waEn;
@@ -465,4 +456,4 @@ if(headerRoot) createRoot(headerRoot).render(h(Header));
 if(footerRoot) createRoot(footerRoot).render(h(Footer));
 if(contactRoot) createRoot(contactRoot).render(h(ContactSection));
 const waRoot=document.createElement("div");waRoot.id="gt-wa-root";document.body.appendChild(waRoot);createRoot(waRoot).render(h(FloatingWhatsApp));
-syncLanguageLinks();initContextualLinks();trackContactIntent();initReveal();initLazy();initMaterialIconFallback();initHashAnchorNavigation();
+syncLanguageLinks();initContextualLinks();startAnalytics({lang:LANG});initReveal();initLazy();initMaterialIconFallback();initHashAnchorNavigation();

@@ -16,3 +16,4 @@ jobs:
       - run: node scripts/seo-audit.mjs
       - run: node scripts/site-ux-audit.mjs
       - run: node --check shared-components.js && node --check copy-overrides.js && node --check seo-copy.js
+      - run: node --test scripts/analytics.test.mjs
